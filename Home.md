@@ -1,4 +1,4 @@
-# Welcome to the project "Glasbeni Koncerti!"
+# Welcome to the project "Glasbeni Koncerti!" (music concerts)
 ## The purpose of the project
 On our portal users can search for interesting concerts of different genres on the schedule. The portal also allows users to check on past events and intresting news.
 ## Our perks
